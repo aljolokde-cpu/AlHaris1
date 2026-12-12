@@ -1,11 +1,1 @@
-{
-  "name": "Al-Hares",
-  "short_name": "Al-Hares",
-  "description": "بوابة العمال والموظفين وحالات الطوارئ",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#f3f4ef",
-  "theme_color": "#14202b",
-  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
-}
+{"name":"الحارس | Al-Hares","short_name":"الحارس","description":"عدّاد دخول وخروج وحافظة موظفين وتقارير طوارئ","start_url":"./index.html","scope":"./","display":"standalone","orientation":"portrait","background_color":"#f3f4ef","theme_color":"#14202b","lang":"ar","dir":"rtl","icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icons/icon-512-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
